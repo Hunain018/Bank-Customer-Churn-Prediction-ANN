@@ -32,7 +32,6 @@ to predict whether a bank customer will churn (leave the bank) based on the
 | `eda_overview.png` | Bar charts: churn distribution & churn rate by country |
 | `training_history.png` | Training/validation loss & accuracy curves |
 | `confusion_matrix.png` | Confusion matrix heatmap on test set |
-| `roc_curve.png` | ROC curve with AUC |
 | `evaluation_results.txt` | All evaluation metrics & classification report |
 | `test_predictions.csv` | Test-set features with actual vs. predicted churn & probabilities |
  
@@ -53,7 +52,6 @@ to predict whether a bank customer will churn (leave the bank) based on the
 **Model performance** (on the held-out 20% test set, 2,000 customers)
 - Test Accuracy: **~86.4%**
 - Test Loss (binary cross-entropy): **~0.34**
-- ROC-AUC: **~0.86**
 - Precision (churn class): **~0.78** — when the model predicts churn, it's
   right about 78% of the time.
 - Recall (churn class): **~0.46** — the model only catches ~46% of
